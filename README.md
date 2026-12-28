@@ -13,6 +13,7 @@ My accepted LeetCode solutions, auto-synced via LeetHub.
 ## Simulation
 |  |
 | ------- |
+| [1518-water-bottles](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/1518-water-bottles) |
 | [2899-last-visited-integers](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/2899-last-visited-integers) |
 | [3842-toggle-light-bulbs](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
@@ -28,4 +29,8 @@ My accepted LeetCode solutions, auto-synced via LeetHub.
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/1732-find-the-highest-altitude) |
+## Math
+|  |
+| ------- |
+| [1518-water-bottles](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/1518-water-bottles) |
 <!---LeetCode Topics End-->
