@@ -34,6 +34,7 @@ My accepted LeetCode solutions, auto-synced via LeetHub.
 ## Math
 |  |
 | ------- |
+| [1486-xor-operation-in-an-array](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1492-the-kth-factor-of-n](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/1492-the-kth-factor-of-n) |
 | [1518-water-bottles](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/1518-water-bottles) |
 ## Number Theory
@@ -44,4 +45,8 @@ My accepted LeetCode solutions, auto-synced via LeetHub.
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/1492-the-kth-factor-of-n) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1486-xor-operation-in-an-array](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 <!---LeetCode Topics End-->
