@@ -59,4 +59,8 @@ My accepted LeetCode solutions, auto-synced via LeetHub.
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
