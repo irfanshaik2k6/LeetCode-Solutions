@@ -63,4 +63,12 @@ My accepted LeetCode solutions, auto-synced via LeetHub.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/irfanshaik2k6/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
