@@ -1,16 +1,13 @@
 class Solution {
     public int subarraySum(int[] nums, int k) {
+        int count = 0;
 
-        int j = 0, count = 0;
-        while( j < nums.length){
+        for ( int i = 0; i < nums.length; i++){
             int sum = 0;
-            for ( int i = j; i < nums.length; i++ ){
-                sum += nums[i];
-                if( sum == k ){
-                    count++;
-                }
+            for( int j = i; j < nums.length; j++ ){
+                sum += nums[j];
+                if( sum == k ) count++;
             }
-            j++;
         }
         return count;
     }
